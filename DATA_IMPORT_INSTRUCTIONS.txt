@@ -1,0 +1,14 @@
+DATA IMPORT INSTRUCTIONS
+
+This project uses CSV datasets to populate the SQL tables using MySQL Workbench Import Wizard.
+
+Steps to import a CSV into a table:
+
+1. Open MySQL Workbench and select your database.
+2. Right-click the table you want to populate and select 'Table Data Import Wizard'.
+3. Click 'Browse' and select the CSV file from the datasets folder.
+4. Map the columns in the CSV to the table columns. Ensure the data types match.
+5. Click 'Next' and then 'Finish' to import the data.
+6. Repeat for each table (products, sales, inventory).
+
+After import, you can run the queries to see results.
